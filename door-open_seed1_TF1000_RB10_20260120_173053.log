@@ -1,0 +1,181 @@
+所有实验开始于: 2026-01-20 17:30:53
+环境: metaworld_door-open-v2
+seed: 1
+反馈设置: max_feedback=1000, reward_batch=10, reward_update=10, feed_type=1
+----------------------------------------
+
+===== 开始运行: train_PEBBLE.py =====
+开始时间: 2026-01-20 17:30:53
+workspace: /home/fudan/RLHF/SelfLearning/exp/metaworld_door-open-v2/NoneSelf/H256_L3_lr0.0003/teacher_b-1_g1_m0_s0_e0/init1000_unsup9000_inter5000_seg50_acttanh_Rlr0.0003_Rupdate10_en3_sample1_large_batch10_schedule_0_label_smooth_0.0/PEBBLE_maxfeed1000_Rbatch10_seed1_2026-01-20_17-30-54
+| [33mtrain[0m | E: 3 | S: 1500 | R: 16.34 | TR: 227.23 | TF: 0 | LR: 0 | NR: 0 | D: 03.3 s | TD: 04.5 s | BR: 0.03 | ALOSS: -1.11 | CLOSS: 0.16 | TLOSS: 0.65 | TVAL: 0.10 | AENT: 2.66 | BCLOSS: 0.00
+| [33mtrain[0m | E: 4 | S: 2000 | R: 16.00 | TR: 253.38 | TF: 0 | LR: 0 | NR: 0 | D: 03.5 s | TD: 08.0 s | BR: 0.03 | ALOSS: -2.11 | CLOSS: 0.16 | TLOSS: 0.62 | TVAL: 0.09 | AENT: 2.66 | BCLOSS: 0.00
+| [33mtrain[0m | E: 5 | S: 2500 | R: 16.37 | TR: 368.36 | TF: 0 | LR: 0 | NR: 0 | D: 03.6 s | TD: 11.6 s | BR: 0.03 | ALOSS: -3.09 | CLOSS: 0.24 | TLOSS: 0.58 | TVAL: 0.09 | AENT: 2.55 | BCLOSS: 0.00
+| [33mtrain[0m | E: 6 | S: 3000 | R: 17.75 | TR: 187.82 | TF: 0 | LR: 0 | NR: 0 | D: 03.6 s | TD: 15.2 s | BR: 0.03 | ALOSS: -4.21 | CLOSS: 0.25 | TLOSS: 0.44 | TVAL: 0.08 | AENT: 1.24 | BCLOSS: 0.00
+| [33mtrain[0m | E: 7 | S: 3500 | R: 16.10 | TR: 212.94 | TF: 0 | LR: 0 | NR: 0 | D: 03.7 s | TD: 18.9 s | BR: 0.03 | ALOSS: -5.55 | CLOSS: 0.29 | TLOSS: 0.39 | TVAL: 0.08 | AENT: 0.73 | BCLOSS: 0.00
+| [33mtrain[0m | E: 8 | S: 4000 | R: 16.77 | TR: 194.76 | TF: 0 | LR: 0 | NR: 0 | D: 03.8 s | TD: 22.7 s | BR: 0.03 | ALOSS: -7.02 | CLOSS: 0.33 | TLOSS: 0.26 | TVAL: 0.08 | AENT: -0.67 | BCLOSS: 0.00
+| [33mtrain[0m | E: 9 | S: 4500 | R: 15.64 | TR: 211.59 | TF: 0 | LR: 0 | NR: 0 | D: 03.9 s | TD: 26.6 s | BR: 0.03 | ALOSS: -8.58 | CLOSS: 0.35 | TLOSS: 0.17 | TVAL: 0.08 | AENT: -1.72 | BCLOSS: 0.00
+| [33mtrain[0m | E: 10 | S: 5000 | R: 14.89 | TR: 223.07 | TF: 0 | LR: 0 | NR: 0 | D: 04.0 s | TD: 30.7 s | BR: 0.03 | ALOSS: -10.08 | CLOSS: 0.36 | TLOSS: 0.16 | TVAL: 0.07 | AENT: -1.85 | BCLOSS: 0.00
+| [33mtrain[0m | E: 11 | S: 5500 | R: 15.31 | TR: 236.23 | TF: 0 | LR: 0 | NR: 0 | D: 04.1 s | TD: 34.7 s | BR: 0.03 | ALOSS: -11.58 | CLOSS: 0.36 | TLOSS: 0.14 | TVAL: 0.07 | AENT: -2.06 | BCLOSS: 0.00
+| [33mtrain[0m | E: 12 | S: 6000 | R: 15.71 | TR: 242.48 | TF: 0 | LR: 0 | NR: 0 | D: 04.2 s | TD: 38.9 s | BR: 0.03 | ALOSS: -13.11 | CLOSS: 0.39 | TLOSS: 0.07 | TVAL: 0.07 | AENT: -2.98 | BCLOSS: 0.00
+| [33mtrain[0m | E: 13 | S: 6500 | R: 15.09 | TR: 253.28 | TF: 0 | LR: 0 | NR: 0 | D: 04.4 s | TD: 43.3 s | BR: 0.03 | ALOSS: -14.83 | CLOSS: 0.43 | TLOSS: 0.03 | TVAL: 0.07 | AENT: -3.61 | BCLOSS: 0.00
+| [33mtrain[0m | E: 14 | S: 7000 | R: 14.67 | TR: 258.00 | TF: 0 | LR: 0 | NR: 0 | D: 04.4 s | TD: 47.7 s | BR: 0.03 | ALOSS: -16.78 | CLOSS: 0.48 | TLOSS: 0.02 | TVAL: 0.07 | AENT: -3.66 | BCLOSS: 0.00
+| [33mtrain[0m | E: 15 | S: 7500 | R: 14.73 | TR: 247.39 | TF: 0 | LR: 0 | NR: 0 | D: 04.4 s | TD: 52.1 s | BR: 0.03 | ALOSS: -18.76 | CLOSS: 0.53 | TLOSS: 0.03 | TVAL: 0.07 | AENT: -3.63 | BCLOSS: 0.00
+| [33mtrain[0m | E: 16 | S: 8000 | R: 14.43 | TR: 257.23 | TF: 0 | LR: 0 | NR: 0 | D: 04.6 s | TD: 56.6 s | BR: 0.03 | ALOSS: -20.82 | CLOSS: 0.52 | TLOSS: 0.01 | TVAL: 0.07 | AENT: -3.89 | BCLOSS: 0.00
+| [33mtrain[0m | E: 17 | S: 8500 | R: 14.14 | TR: 239.17 | TF: 0 | LR: 0 | NR: 0 | D: 04.7 s | TD: 61.4 s | BR: 0.03 | ALOSS: -22.84 | CLOSS: 0.55 | TLOSS: -0.00 | TVAL: 0.07 | AENT: -4.06 | BCLOSS: 0.00
+| [33mtrain[0m | E: 18 | S: 9000 | R: 13.98 | TR: 280.87 | TF: 0 | LR: 0 | NR: 0 | D: 04.8 s | TD: 66.2 s | BR: 0.03 | ALOSS: -24.88 | CLOSS: 0.59 | TLOSS: -0.03 | TVAL: 0.07 | AENT: -4.37 | BCLOSS: 0.00
+| [33mtrain[0m | E: 19 | S: 9500 | R: 14.01 | TR: 242.53 | TF: 0 | LR: 0 | NR: 0 | D: 04.8 s | TD: 71.0 s | BR: 0.03 | ALOSS: -26.70 | CLOSS: 0.62 | TLOSS: -0.01 | TVAL: 0.07 | AENT: -4.13 | BCLOSS: 0.00
+| [33mtrain[0m | E: 20 | S: 10000 | R: 14.12 | TR: 242.29 | TF: 0 | LR: 0 | NR: 0 | D: 05.1 s | TD: 76.1 s | BR: 0.03 | ALOSS: -28.51 | CLOSS: 0.61 | TLOSS: 0.00 | TVAL: 0.07 | AENT: -3.96 | BCLOSS: 0.00
+| [32meval[0m  | E: 20 | S: 10000 | R: 287.09 | TR: 287.09 | TS: 0.00
+Reward function is updated!! ACC: 0.9
+| [33mtrain[0m | E: 21 | S: 10500 | R: 14.23 | TR: 276.80 | TF: 0 | LR: 0 | NR: 0 | D: 16.1 s | TD: 92.2 s | BR: 0.07 | ALOSS: -0.57 | CLOSS: 0.00 | TLOSS: 0.43 | TVAL: 0.06 | AENT: 2.68 | BCLOSS: 0.00
+| [33mtrain[0m | E: 22 | S: 11000 | R: 38.84 | TR: 196.78 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 95.0 s | BR: 0.07 | ALOSS: -0.80 | CLOSS: 0.00 | TLOSS: 0.40 | TVAL: 0.06 | AENT: 2.69 | BCLOSS: 0.00
+| [33mtrain[0m | E: 23 | S: 11500 | R: 51.20 | TR: 248.77 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 97.8 s | BR: 0.08 | ALOSS: -1.03 | CLOSS: 0.00 | TLOSS: 0.37 | TVAL: 0.06 | AENT: 2.68 | BCLOSS: 0.00
+| [33mtrain[0m | E: 24 | S: 12000 | R: 60.91 | TR: 338.05 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 100.6 s | BR: 0.08 | ALOSS: -1.26 | CLOSS: 0.00 | TLOSS: 0.35 | TVAL: 0.05 | AENT: 2.67 | BCLOSS: 0.00
+| [33mtrain[0m | E: 25 | S: 12500 | R: 50.69 | TR: 226.88 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 103.4 s | BR: 0.08 | ALOSS: -1.49 | CLOSS: 0.00 | TLOSS: 0.34 | TVAL: 0.05 | AENT: 2.67 | BCLOSS: 0.00
+| [33mtrain[0m | E: 26 | S: 13000 | R: 52.83 | TR: 283.88 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 106.2 s | BR: 0.08 | ALOSS: -1.71 | CLOSS: 0.00 | TLOSS: 0.32 | TVAL: 0.05 | AENT: 2.66 | BCLOSS: 0.00
+| [33mtrain[0m | E: 27 | S: 13500 | R: 60.59 | TR: 280.88 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 109.0 s | BR: 0.08 | ALOSS: -1.93 | CLOSS: 0.00 | TLOSS: 0.31 | TVAL: 0.05 | AENT: 2.65 | BCLOSS: 0.00
+| [33mtrain[0m | E: 28 | S: 14000 | R: 51.98 | TR: 302.34 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 111.8 s | BR: 0.08 | ALOSS: -2.15 | CLOSS: 0.00 | TLOSS: 0.29 | TVAL: 0.04 | AENT: 2.64 | BCLOSS: 0.00
+| [33mtrain[0m | E: 29 | S: 14500 | R: 52.71 | TR: 285.38 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 114.6 s | BR: 0.08 | ALOSS: -2.35 | CLOSS: 0.00 | TLOSS: 0.28 | TVAL: 0.04 | AENT: 2.62 | BCLOSS: 0.00
+| [33mtrain[0m | E: 30 | S: 15000 | R: 59.08 | TR: 294.59 | TF: 10 | LR: 10 | NR: 0 | D: 02.8 s | TD: 117.3 s | BR: 0.08 | ALOSS: -2.55 | CLOSS: 0.00 | TLOSS: 0.26 | TVAL: 0.04 | AENT: 2.61 | BCLOSS: 0.00
+Reward function is updated!! ACC: 0.9
+| [33mtrain[0m | E: 31 | S: 15500 | R: 50.45 | TR: 212.80 | TF: 10 | LR: 10 | NR: 0 | D: 02.9 s | TD: 120.2 s | BR: 0.14 | ALOSS: -2.88 | CLOSS: 0.00 | TLOSS: 0.24 | TVAL: 0.04 | AENT: 2.29 | BCLOSS: 0.00
+| [33mtrain[0m | E: 32 | S: 16000 | R: 121.63 | TR: 275.80 | TF: 20 | LR: 20 | NR: 0 | D: 02.8 s | TD: 123.0 s | BR: 0.15 | ALOSS: -3.18 | CLOSS: 0.00 | TLOSS: 0.23 | TVAL: 0.04 | AENT: 2.24 | BCLOSS: 0.00
+| [33mtrain[0m | E: 33 | S: 16500 | R: 125.99 | TR: 284.39 | TF: 20 | LR: 20 | NR: 0 | D: 02.8 s | TD: 125.8 s | BR: 0.15 | ALOSS: -3.47 | CLOSS: 0.00 | TLOSS: 0.22 | TVAL: 0.04 | AENT: 2.19 | BCLOSS: 0.00
+| [33mtrain[0m | E: 34 | S: 17000 | R: 121.79 | TR: 307.71 | TF: 20 | LR: 20 | NR: 0 | D: 03.0 s | TD: 128.8 s | BR: 0.15 | ALOSS: -3.76 | CLOSS: 0.00 | TLOSS: 0.21 | TVAL: 0.03 | AENT: 2.13 | BCLOSS: 0.00
+| [33mtrain[0m | E: 35 | S: 17500 | R: 102.14 | TR: 400.03 | TF: 20 | LR: 20 | NR: 0 | D: 02.8 s | TD: 131.6 s | BR: 0.15 | ALOSS: -4.04 | CLOSS: 0.00 | TLOSS: 0.19 | TVAL: 0.03 | AENT: 2.06 | BCLOSS: 0.00
+| [33mtrain[0m | E: 36 | S: 18000 | R: 124.54 | TR: 267.07 | TF: 20 | LR: 20 | NR: 0 | D: 02.8 s | TD: 134.4 s | BR: 0.16 | ALOSS: -4.32 | CLOSS: 0.00 | TLOSS: 0.18 | TVAL: 0.03 | AENT: 1.99 | BCLOSS: 0.00
+| [33mtrain[0m | E: 37 | S: 18500 | R: 106.20 | TR: 364.43 | TF: 20 | LR: 20 | NR: 0 | D: 02.8 s | TD: 137.2 s | BR: 0.16 | ALOSS: -4.59 | CLOSS: 0.00 | TLOSS: 0.17 | TVAL: 0.03 | AENT: 1.92 | BCLOSS: 0.00
+| [33mtrain[0m | E: 38 | S: 19000 | R: 124.95 | TR: 308.76 | TF: 20 | LR: 20 | NR: 0 | D: 02.8 s | TD: 140.1 s | BR: 0.16 | ALOSS: -4.87 | CLOSS: 0.00 | TLOSS: 0.16 | TVAL: 0.03 | AENT: 1.84 | BCLOSS: 0.00
+| [33mtrain[0m | E: 39 | S: 19500 | R: 122.51 | TR: 285.79 | TF: 20 | LR: 20 | NR: 0 | D: 02.8 s | TD: 142.9 s | BR: 0.16 | ALOSS: -5.14 | CLOSS: 0.00 | TLOSS: 0.16 | TVAL: 0.03 | AENT: 1.76 | BCLOSS: 0.00
+| [33mtrain[0m | E: 40 | S: 20000 | R: 117.81 | TR: 289.12 | TF: 20 | LR: 20 | NR: 0 | D: 02.9 s | TD: 145.8 s | BR: 0.16 | ALOSS: -5.40 | CLOSS: 0.00 | TLOSS: 0.15 | TVAL: 0.03 | AENT: 1.68 | BCLOSS: 0.00
+| [32meval[0m  | E: 40 | S: 20000 | R: 284.23 | TR: 284.23 | TS: 0.00
+Reward function is updated!! ACC: 0.8555555555555556
+| [33mtrain[0m | E: 41 | S: 20500 | R: 106.26 | TR: 337.73 | TF: 20 | LR: 20 | NR: 0 | D: 07.7 s | TD: 153.4 s | BR: 0.14 | ALOSS: -5.64 | CLOSS: 0.00 | TLOSS: 0.13 | TVAL: 0.02 | AENT: 1.07 | BCLOSS: 0.00
+| [33mtrain[0m | E: 42 | S: 21000 | R: 138.44 | TR: 225.86 | TF: 30 | LR: 30 | NR: 0 | D: 02.9 s | TD: 156.3 s | BR: 0.14 | ALOSS: -5.89 | CLOSS: 0.00 | TLOSS: 0.12 | TVAL: 0.02 | AENT: 0.98 | BCLOSS: 0.00
+| [33mtrain[0m | E: 43 | S: 21500 | R: 111.45 | TR: 326.40 | TF: 30 | LR: 30 | NR: 0 | D: 02.9 s | TD: 159.2 s | BR: 0.15 | ALOSS: -6.12 | CLOSS: 0.00 | TLOSS: 0.11 | TVAL: 0.02 | AENT: 0.82 | BCLOSS: 0.00
+| [33mtrain[0m | E: 44 | S: 22000 | R: 116.75 | TR: 365.78 | TF: 30 | LR: 30 | NR: 0 | D: 02.8 s | TD: 162.0 s | BR: 0.15 | ALOSS: -6.37 | CLOSS: 0.00 | TLOSS: 0.10 | TVAL: 0.02 | AENT: 0.74 | BCLOSS: 0.00
+| [33mtrain[0m | E: 45 | S: 22500 | R: 115.85 | TR: 351.06 | TF: 30 | LR: 30 | NR: 0 | D: 02.8 s | TD: 164.9 s | BR: 0.15 | ALOSS: -6.60 | CLOSS: 0.00 | TLOSS: 0.10 | TVAL: 0.02 | AENT: 0.61 | BCLOSS: 0.00
+| [33mtrain[0m | E: 46 | S: 23000 | R: 112.06 | TR: 323.02 | TF: 30 | LR: 30 | NR: 0 | D: 02.8 s | TD: 167.7 s | BR: 0.15 | ALOSS: -6.83 | CLOSS: 0.00 | TLOSS: 0.09 | TVAL: 0.02 | AENT: 0.53 | BCLOSS: 0.00
+| [33mtrain[0m | E: 47 | S: 23500 | R: 119.60 | TR: 336.19 | TF: 30 | LR: 30 | NR: 0 | D: 02.9 s | TD: 170.6 s | BR: 0.15 | ALOSS: -7.06 | CLOSS: 0.00 | TLOSS: 0.08 | TVAL: 0.02 | AENT: 0.39 | BCLOSS: 0.00
+| [33mtrain[0m | E: 48 | S: 24000 | R: 122.75 | TR: 331.67 | TF: 30 | LR: 30 | NR: 0 | D: 02.9 s | TD: 173.5 s | BR: 0.16 | ALOSS: -7.29 | CLOSS: 0.00 | TLOSS: 0.08 | TVAL: 0.02 | AENT: 0.26 | BCLOSS: 0.00
+| [33mtrain[0m | E: 49 | S: 24500 | R: 123.79 | TR: 322.67 | TF: 30 | LR: 30 | NR: 0 | D: 02.9 s | TD: 176.3 s | BR: 0.16 | ALOSS: -7.51 | CLOSS: 0.00 | TLOSS: 0.07 | TVAL: 0.02 | AENT: 0.14 | BCLOSS: 0.00
+| [33mtrain[0m | E: 50 | S: 25000 | R: 113.61 | TR: 297.50 | TF: 30 | LR: 30 | NR: 0 | D: 02.9 s | TD: 179.2 s | BR: 0.16 | ALOSS: -7.73 | CLOSS: 0.00 | TLOSS: 0.07 | TVAL: 0.02 | AENT: 0.09 | BCLOSS: 0.00
+Reward function is updated!! ACC: 0.85
+| [33mtrain[0m | E: 51 | S: 25500 | R: 120.97 | TR: 309.19 | TF: 30 | LR: 30 | NR: 0 | D: 02.9 s | TD: 182.2 s | BR: 0.12 | ALOSS: -7.83 | CLOSS: 0.00 | TLOSS: 0.08 | TVAL: 0.02 | AENT: 0.92 | BCLOSS: 0.00
+| [33mtrain[0m | E: 52 | S: 26000 | R: 86.54 | TR: 385.07 | TF: 40 | LR: 40 | NR: 0 | D: 02.9 s | TD: 185.0 s | BR: 0.12 | ALOSS: -7.95 | CLOSS: 0.00 | TLOSS: 0.07 | TVAL: 0.02 | AENT: 0.81 | BCLOSS: 0.00
+| [33mtrain[0m | E: 53 | S: 26500 | R: 72.07 | TR: 237.49 | TF: 40 | LR: 40 | NR: 0 | D: 02.9 s | TD: 187.9 s | BR: 0.12 | ALOSS: -8.08 | CLOSS: 0.00 | TLOSS: 0.07 | TVAL: 0.01 | AENT: 0.71 | BCLOSS: 0.00
+| [33mtrain[0m | E: 54 | S: 27000 | R: 69.76 | TR: 180.18 | TF: 40 | LR: 40 | NR: 0 | D: 02.9 s | TD: 190.8 s | BR: 0.12 | ALOSS: -8.20 | CLOSS: 0.00 | TLOSS: 0.06 | TVAL: 0.01 | AENT: 0.48 | BCLOSS: 0.00
+| [33mtrain[0m | E: 55 | S: 27500 | R: 69.51 | TR: 180.94 | TF: 40 | LR: 40 | NR: 0 | D: 02.9 s | TD: 193.7 s | BR: 0.12 | ALOSS: -8.32 | CLOSS: 0.00 | TLOSS: 0.06 | TVAL: 0.01 | AENT: 0.35 | BCLOSS: 0.00
+| [33mtrain[0m | E: 56 | S: 28000 | R: 64.21 | TR: 191.38 | TF: 40 | LR: 40 | NR: 0 | D: 03.0 s | TD: 196.7 s | BR: 0.12 | ALOSS: -8.44 | CLOSS: 0.00 | TLOSS: 0.05 | TVAL: 0.01 | AENT: 0.27 | BCLOSS: 0.00
+| [33mtrain[0m | E: 57 | S: 28500 | R: 64.55 | TR: 181.38 | TF: 40 | LR: 40 | NR: 0 | D: 02.9 s | TD: 199.6 s | BR: 0.12 | ALOSS: -8.55 | CLOSS: 0.00 | TLOSS: 0.05 | TVAL: 0.01 | AENT: 0.14 | BCLOSS: 0.00
+| [33mtrain[0m | E: 58 | S: 29000 | R: 61.88 | TR: 176.03 | TF: 40 | LR: 40 | NR: 0 | D: 02.8 s | TD: 202.4 s | BR: 0.12 | ALOSS: -8.65 | CLOSS: 0.00 | TLOSS: 0.05 | TVAL: 0.01 | AENT: 0.07 | BCLOSS: 0.00
+| [33mtrain[0m | E: 59 | S: 29500 | R: 64.49 | TR: 177.69 | TF: 40 | LR: 40 | NR: 0 | D: 03.0 s | TD: 205.4 s | BR: 0.12 | ALOSS: -8.75 | CLOSS: 0.00 | TLOSS: 0.04 | TVAL: 0.01 | AENT: -0.03 | BCLOSS: 0.00
+| [33mtrain[0m | E: 60 | S: 30000 | R: 69.09 | TR: 182.76 | TF: 40 | LR: 40 | NR: 0 | D: 03.0 s | TD: 208.5 s | BR: 0.12 | ALOSS: -8.86 | CLOSS: 0.00 | TLOSS: 0.04 | TVAL: 0.01 | AENT: -0.12 | BCLOSS: 0.00
+| [32meval[0m  | E: 60 | S: 30000 | R: 200.08 | TR: 200.08 | TS: 0.00
+Reward function is updated!! ACC: 0.8733333333333334
+| [33mtrain[0m | E: 61 | S: 30500 | R: 59.36 | TR: 181.33 | TF: 40 | LR: 40 | NR: 0 | D: 07.8 s | TD: 216.2 s | BR: 0.10 | ALOSS: -8.88 | CLOSS: 0.00 | TLOSS: 0.05 | TVAL: 0.01 | AENT: 0.61 | BCLOSS: 0.00
+| [33mtrain[0m | E: 62 | S: 31000 | R: 41.42 | TR: 183.57 | TF: 50 | LR: 50 | NR: 0 | D: 03.0 s | TD: 219.2 s | BR: 0.10 | ALOSS: -8.93 | CLOSS: 0.00 | TLOSS: 0.04 | TVAL: 0.01 | AENT: 0.33 | BCLOSS: 0.00
+| [33mtrain[0m | E: 63 | S: 31500 | R: 42.95 | TR: 182.92 | TF: 50 | LR: 50 | NR: 0 | D: 02.9 s | TD: 222.1 s | BR: 0.10 | ALOSS: -9.00 | CLOSS: 0.00 | TLOSS: 0.04 | TVAL: 0.01 | AENT: 0.15 | BCLOSS: 0.00
+| [33mtrain[0m | E: 64 | S: 32000 | R: 46.69 | TR: 182.14 | TF: 50 | LR: 50 | NR: 0 | D: 02.9 s | TD: 225.0 s | BR: 0.10 | ALOSS: -9.05 | CLOSS: 0.00 | TLOSS: 0.04 | TVAL: 0.01 | AENT: 0.08 | BCLOSS: 0.00
+| [33mtrain[0m | E: 65 | S: 32500 | R: 48.91 | TR: 189.24 | TF: 50 | LR: 50 | NR: 0 | D: 02.9 s | TD: 227.9 s | BR: 0.10 | ALOSS: -9.11 | CLOSS: 0.00 | TLOSS: 0.03 | TVAL: 0.01 | AENT: -0.03 | BCLOSS: 0.00
+| [33mtrain[0m | E: 66 | S: 33000 | R: 49.08 | TR: 189.02 | TF: 50 | LR: 50 | NR: 0 | D: 02.9 s | TD: 230.8 s | BR: 0.10 | ALOSS: -9.17 | CLOSS: 0.00 | TLOSS: 0.03 | TVAL: 0.01 | AENT: -0.11 | BCLOSS: 0.00
+| [33mtrain[0m | E: 67 | S: 33500 | R: 48.27 | TR: 184.15 | TF: 50 | LR: 50 | NR: 0 | D: 02.8 s | TD: 233.6 s | BR: 0.10 | ALOSS: -9.21 | CLOSS: 0.00 | TLOSS: 0.03 | TVAL: 0.01 | AENT: -0.19 | BCLOSS: 0.00
+| [33mtrain[0m | E: 68 | S: 34000 | R: 48.21 | TR: 186.35 | TF: 50 | LR: 50 | NR: 0 | D: 02.9 s | TD: 236.5 s | BR: 0.10 | ALOSS: -9.26 | CLOSS: 0.00 | TLOSS: 0.03 | TVAL: 0.01 | AENT: -0.29 | BCLOSS: 0.00
+| [33mtrain[0m | E: 69 | S: 34500 | R: 50.97 | TR: 184.17 | TF: 50 | LR: 50 | NR: 0 | D: 02.9 s | TD: 239.4 s | BR: 0.10 | ALOSS: -9.32 | CLOSS: 0.00 | TLOSS: 0.03 | TVAL: 0.01 | AENT: -0.44 | BCLOSS: 0.00
+| [33mtrain[0m | E: 70 | S: 35000 | R: 54.19 | TR: 188.68 | TF: 50 | LR: 50 | NR: 0 | D: 03.0 s | TD: 242.4 s | BR: 0.10 | ALOSS: -9.38 | CLOSS: 0.00 | TLOSS: 0.02 | TVAL: 0.01 | AENT: -0.62 | BCLOSS: 0.00
+Reward function is updated!! ACC: 0.9388888888888888
+| [33mtrain[0m | E: 71 | S: 35500 | R: 56.64 | TR: 183.70 | TF: 50 | LR: 50 | NR: 0 | D: 03.0 s | TD: 245.3 s | BR: 0.08 | ALOSS: -9.48 | CLOSS: 0.00 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -2.52 | BCLOSS: 0.00
+| [33mtrain[0m | E: 72 | S: 36000 | R: 117.83 | TR: 204.16 | TF: 60 | LR: 60 | NR: 0 | D: 02.8 s | TD: 248.2 s | BR: 0.08 | ALOSS: -9.63 | CLOSS: 0.00 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -2.67 | BCLOSS: 0.00
+| [33mtrain[0m | E: 73 | S: 36500 | R: 138.68 | TR: 217.17 | TF: 60 | LR: 60 | NR: 0 | D: 02.8 s | TD: 251.0 s | BR: 0.09 | ALOSS: -9.80 | CLOSS: 0.00 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -2.69 | BCLOSS: 0.00
+| [33mtrain[0m | E: 74 | S: 37000 | R: 139.88 | TR: 220.30 | TF: 60 | LR: 60 | NR: 0 | D: 02.8 s | TD: 253.8 s | BR: 0.09 | ALOSS: -9.96 | CLOSS: 0.00 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -2.74 | BCLOSS: 0.00
+| [33mtrain[0m | E: 75 | S: 37500 | R: 136.16 | TR: 207.56 | TF: 60 | LR: 60 | NR: 0 | D: 02.8 s | TD: 256.6 s | BR: 0.09 | ALOSS: -10.11 | CLOSS: 0.00 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -2.85 | BCLOSS: 0.00
+| [33mtrain[0m | E: 76 | S: 38000 | R: 142.32 | TR: 227.89 | TF: 60 | LR: 60 | NR: 0 | D: 02.8 s | TD: 259.4 s | BR: 0.09 | ALOSS: -10.27 | CLOSS: 0.00 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -2.93 | BCLOSS: 0.00
+| [33mtrain[0m | E: 77 | S: 38500 | R: 139.63 | TR: 217.92 | TF: 60 | LR: 60 | NR: 0 | D: 02.8 s | TD: 262.2 s | BR: 0.10 | ALOSS: -10.44 | CLOSS: 0.00 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -3.07 | BCLOSS: 0.00
+| [33mtrain[0m | E: 78 | S: 39000 | R: 142.63 | TR: 221.15 | TF: 60 | LR: 60 | NR: 0 | D: 02.8 s | TD: 265.0 s | BR: 0.10 | ALOSS: -10.59 | CLOSS: 0.00 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.18 | BCLOSS: 0.00
+| [33mtrain[0m | E: 79 | S: 39500 | R: 138.93 | TR: 210.54 | TF: 60 | LR: 60 | NR: 0 | D: 02.9 s | TD: 267.9 s | BR: 0.10 | ALOSS: -10.75 | CLOSS: 0.00 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.33 | BCLOSS: 0.00
+| [33mtrain[0m | E: 80 | S: 40000 | R: 141.44 | TR: 214.83 | TF: 60 | LR: 60 | NR: 0 | D: 02.8 s | TD: 270.7 s | BR: 0.10 | ALOSS: -10.92 | CLOSS: 0.00 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.49 | BCLOSS: 0.00
+| [32meval[0m  | E: 80 | S: 40000 | R: 218.19 | TR: 218.19 | TS: 0.00
+Reward function is updated!! ACC: 0.9619047619047619
+| [33mtrain[0m | E: 81 | S: 40500 | R: 142.47 | TR: 220.21 | TF: 60 | LR: 60 | NR: 0 | D: 07.2 s | TD: 277.9 s | BR: 0.07 | ALOSS: -11.03 | CLOSS: 0.00 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.27 | BCLOSS: 0.00
+| [33mtrain[0m | E: 82 | S: 41000 | R: 124.15 | TR: 852.27 | TF: 70 | LR: 70 | NR: 0 | D: 02.8 s | TD: 280.7 s | BR: 0.07 | ALOSS: -11.14 | CLOSS: 0.00 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.22 | BCLOSS: 0.00
+| [33mtrain[0m | E: 83 | S: 41500 | R: 109.37 | TR: 205.97 | TF: 70 | LR: 70 | NR: 0 | D: 02.8 s | TD: 283.5 s | BR: 0.07 | ALOSS: -11.26 | CLOSS: 0.00 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.34 | BCLOSS: 0.00
+| [33mtrain[0m | E: 84 | S: 42000 | R: 136.02 | TR: 223.81 | TF: 70 | LR: 70 | NR: 0 | D: 02.8 s | TD: 286.3 s | BR: 0.08 | ALOSS: -11.40 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.53 | BCLOSS: 0.00
+| [33mtrain[0m | E: 85 | S: 42500 | R: 124.07 | TR: 218.51 | TF: 70 | LR: 70 | NR: 0 | D: 02.9 s | TD: 289.3 s | BR: 0.08 | ALOSS: -11.51 | CLOSS: 0.00 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.68 | BCLOSS: 0.00
+| [33mtrain[0m | E: 86 | S: 43000 | R: 124.43 | TR: 212.13 | TF: 70 | LR: 70 | NR: 0 | D: 02.9 s | TD: 292.2 s | BR: 0.08 | ALOSS: -11.66 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.79 | BCLOSS: 0.00
+| [33mtrain[0m | E: 87 | S: 43500 | R: 136.67 | TR: 225.55 | TF: 70 | LR: 70 | NR: 0 | D: 02.8 s | TD: 295.0 s | BR: 0.08 | ALOSS: -11.79 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.79 | BCLOSS: 0.00
+| [33mtrain[0m | E: 88 | S: 44000 | R: 126.28 | TR: 213.35 | TF: 70 | LR: 70 | NR: 0 | D: 02.9 s | TD: 297.9 s | BR: 0.09 | ALOSS: -11.93 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.80 | BCLOSS: 0.00
+| [33mtrain[0m | E: 89 | S: 44500 | R: 105.14 | TR: 198.80 | TF: 70 | LR: 70 | NR: 0 | D: 02.9 s | TD: 300.8 s | BR: 0.09 | ALOSS: -12.05 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.89 | BCLOSS: 0.00
+| [33mtrain[0m | E: 90 | S: 45000 | R: 135.54 | TR: 211.75 | TF: 70 | LR: 70 | NR: 0 | D: 02.9 s | TD: 303.6 s | BR: 0.09 | ALOSS: -12.18 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.00 | AENT: -3.95 | BCLOSS: 0.00
+Reward function is updated!! ACC: 0.9375
+| [33mtrain[0m | E: 91 | S: 45500 | R: 128.02 | TR: 210.06 | TF: 70 | LR: 70 | NR: 0 | D: 03.0 s | TD: 306.6 s | BR: 0.10 | ALOSS: -12.37 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.00 | AENT: -4.51 | BCLOSS: 0.00
+| [33mtrain[0m | E: 92 | S: 46000 | R: 146.36 | TR: 244.72 | TF: 80 | LR: 80 | NR: 0 | D: 02.8 s | TD: 309.5 s | BR: 0.10 | ALOSS: -12.54 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.00 | AENT: -4.46 | BCLOSS: 0.00
+| [33mtrain[0m | E: 93 | S: 46500 | R: 142.40 | TR: 253.23 | TF: 80 | LR: 80 | NR: 0 | D: 02.8 s | TD: 312.3 s | BR: 0.10 | ALOSS: -12.73 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.00 | AENT: -4.38 | BCLOSS: 0.00
+| [33mtrain[0m | E: 94 | S: 47000 | R: 144.36 | TR: 1006.13 | TF: 80 | LR: 80 | NR: 0 | D: 02.8 s | TD: 315.1 s | BR: 0.10 | ALOSS: -12.89 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.00 | AENT: -4.20 | BCLOSS: 0.00
+| [33mtrain[0m | E: 95 | S: 47500 | R: 143.77 | TR: 238.70 | TF: 80 | LR: 80 | NR: 0 | D: 02.9 s | TD: 318.0 s | BR: 0.10 | ALOSS: -13.06 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.00 | AENT: -4.14 | BCLOSS: 0.00
+| [33mtrain[0m | E: 96 | S: 48000 | R: 146.38 | TR: 257.39 | TF: 80 | LR: 80 | NR: 0 | D: 02.9 s | TD: 320.9 s | BR: 0.11 | ALOSS: -13.25 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.00 | AENT: -4.27 | BCLOSS: 0.00
+| [33mtrain[0m | E: 97 | S: 48500 | R: 163.48 | TR: 1096.36 | TF: 80 | LR: 80 | NR: 0 | D: 02.8 s | TD: 323.7 s | BR: 0.11 | ALOSS: -13.43 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.25 | BCLOSS: 0.00
+| [33mtrain[0m | E: 98 | S: 49000 | R: 153.40 | TR: 387.76 | TF: 80 | LR: 80 | NR: 0 | D: 02.9 s | TD: 326.6 s | BR: 0.11 | ALOSS: -13.60 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.03 | BCLOSS: 0.00
+| [33mtrain[0m | E: 99 | S: 49500 | R: 150.50 | TR: 457.87 | TF: 80 | LR: 80 | NR: 0 | D: 02.9 s | TD: 329.5 s | BR: 0.11 | ALOSS: -13.79 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.99 | BCLOSS: 0.00
+| [33mtrain[0m | E: 100 | S: 50000 | R: 147.15 | TR: 281.26 | TF: 80 | LR: 80 | NR: 0 | D: 02.9 s | TD: 332.4 s | BR: 0.11 | ALOSS: -13.96 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.95 | BCLOSS: 0.00
+| [32meval[0m  | E: 100 | S: 50000 | R: 238.92 | TR: 238.92 | TS: 0.00
+Reward function is updated!! ACC: 0.9629629629629629
+| [33mtrain[0m | E: 101 | S: 50500 | R: 146.18 | TR: 243.54 | TF: 80 | LR: 80 | NR: 0 | D: 07.2 s | TD: 339.6 s | BR: 0.10 | ALOSS: -14.17 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.68 | BCLOSS: 0.00
+| [33mtrain[0m | E: 102 | S: 51000 | R: 165.13 | TR: 423.78 | TF: 90 | LR: 90 | NR: 0 | D: 02.9 s | TD: 342.5 s | BR: 0.11 | ALOSS: -14.38 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.38 | BCLOSS: 0.00
+| [33mtrain[0m | E: 103 | S: 51500 | R: 163.97 | TR: 402.09 | TF: 90 | LR: 90 | NR: 0 | D: 02.8 s | TD: 345.3 s | BR: 0.11 | ALOSS: -14.58 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.33 | BCLOSS: 0.00
+| [33mtrain[0m | E: 104 | S: 52000 | R: 168.06 | TR: 386.50 | TF: 90 | LR: 90 | NR: 0 | D: 02.8 s | TD: 348.1 s | BR: 0.11 | ALOSS: -14.81 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.33 | BCLOSS: 0.00
+| [33mtrain[0m | E: 105 | S: 52500 | R: 171.94 | TR: 258.67 | TF: 90 | LR: 90 | NR: 0 | D: 02.8 s | TD: 351.0 s | BR: 0.11 | ALOSS: -15.04 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.41 | BCLOSS: 0.00
+| [33mtrain[0m | E: 106 | S: 53000 | R: 171.39 | TR: 274.10 | TF: 90 | LR: 90 | NR: 0 | D: 02.9 s | TD: 353.8 s | BR: 0.12 | ALOSS: -15.26 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.56 | BCLOSS: 0.00
+| [33mtrain[0m | E: 107 | S: 53500 | R: 163.26 | TR: 265.69 | TF: 90 | LR: 90 | NR: 0 | D: 02.8 s | TD: 356.6 s | BR: 0.12 | ALOSS: -15.49 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.53 | BCLOSS: 0.00
+| [33mtrain[0m | E: 108 | S: 54000 | R: 180.56 | TR: 293.36 | TF: 90 | LR: 90 | NR: 0 | D: 02.8 s | TD: 359.5 s | BR: 0.12 | ALOSS: -15.74 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.48 | BCLOSS: 0.00
+| [33mtrain[0m | E: 109 | S: 54500 | R: 194.03 | TR: 311.87 | TF: 90 | LR: 90 | NR: 0 | D: 02.9 s | TD: 362.4 s | BR: 0.12 | ALOSS: -16.00 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.24 | BCLOSS: 0.00
+| [33mtrain[0m | E: 110 | S: 55000 | R: 193.53 | TR: 322.36 | TF: 90 | LR: 90 | NR: 0 | D: 02.8 s | TD: 365.2 s | BR: 0.13 | ALOSS: -16.24 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.10 | BCLOSS: 0.00
+Reward function is updated!! ACC: 0.9633333333333333
+| [33mtrain[0m | E: 111 | S: 55500 | R: 198.91 | TR: 308.21 | TF: 90 | LR: 90 | NR: 0 | D: 03.0 s | TD: 368.2 s | BR: 0.11 | ALOSS: -16.48 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.57 | BCLOSS: 0.00
+| [33mtrain[0m | E: 112 | S: 56000 | R: 171.03 | TR: 263.41 | TF: 100 | LR: 100 | NR: 0 | D: 02.9 s | TD: 371.2 s | BR: 0.11 | ALOSS: -16.72 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.38 | BCLOSS: 0.00
+| [33mtrain[0m | E: 113 | S: 56500 | R: 162.85 | TR: 248.91 | TF: 100 | LR: 100 | NR: 0 | D: 02.8 s | TD: 374.0 s | BR: 0.11 | ALOSS: -16.95 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.20 | BCLOSS: 0.00
+| [33mtrain[0m | E: 114 | S: 57000 | R: 168.66 | TR: 258.17 | TF: 100 | LR: 100 | NR: 0 | D: 02.8 s | TD: 376.8 s | BR: 0.11 | ALOSS: -17.17 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.34 | BCLOSS: 0.00
+| [33mtrain[0m | E: 115 | S: 57500 | R: 175.38 | TR: 264.91 | TF: 100 | LR: 100 | NR: 0 | D: 02.8 s | TD: 379.6 s | BR: 0.11 | ALOSS: -17.38 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.18 | BCLOSS: 0.00
+| [33mtrain[0m | E: 116 | S: 58000 | R: 161.45 | TR: 246.20 | TF: 100 | LR: 100 | NR: 0 | D: 02.8 s | TD: 382.4 s | BR: 0.12 | ALOSS: -17.59 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.13 | BCLOSS: 0.00
+| [33mtrain[0m | E: 117 | S: 58500 | R: 184.89 | TR: 255.37 | TF: 100 | LR: 100 | NR: 0 | D: 02.8 s | TD: 385.3 s | BR: 0.12 | ALOSS: -17.79 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.14 | BCLOSS: 0.00
+| [33mtrain[0m | E: 118 | S: 59000 | R: 180.13 | TR: 257.26 | TF: 100 | LR: 100 | NR: 0 | D: 02.8 s | TD: 388.1 s | BR: 0.12 | ALOSS: -17.97 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.10 | BCLOSS: 0.00
+| [33mtrain[0m | E: 119 | S: 59500 | R: 181.43 | TR: 253.83 | TF: 100 | LR: 100 | NR: 0 | D: 02.8 s | TD: 390.9 s | BR: 0.12 | ALOSS: -18.13 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.25 | BCLOSS: 0.00
+| [33mtrain[0m | E: 120 | S: 60000 | R: 178.92 | TR: 264.53 | TF: 100 | LR: 100 | NR: 0 | D: 02.8 s | TD: 393.7 s | BR: 0.13 | ALOSS: -18.31 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.21 | BCLOSS: 0.00
+| [32meval[0m  | E: 120 | S: 60000 | R: 255.72 | TR: 255.72 | TS: 0.00
+Reward function is updated!! ACC: 0.9727272727272728
+| [33mtrain[0m | E: 121 | S: 60500 | R: 179.36 | TR: 252.68 | TF: 100 | LR: 100 | NR: 0 | D: 06.9 s | TD: 400.6 s | BR: 0.12 | ALOSS: -18.51 | CLOSS: 0.01 | TLOSS: -0.01 | TVAL: 0.01 | AENT: -5.11 | BCLOSS: 0.00
+| [33mtrain[0m | E: 122 | S: 61000 | R: 221.28 | TR: 264.27 | TF: 110 | LR: 110 | NR: 0 | D: 02.8 s | TD: 403.4 s | BR: 0.13 | ALOSS: -18.70 | CLOSS: 0.01 | TLOSS: -0.01 | TVAL: 0.01 | AENT: -4.92 | BCLOSS: 0.00
+| [33mtrain[0m | E: 123 | S: 61500 | R: 224.56 | TR: 268.23 | TF: 110 | LR: 110 | NR: 0 | D: 02.8 s | TD: 406.3 s | BR: 0.13 | ALOSS: -18.89 | CLOSS: 0.01 | TLOSS: -0.01 | TVAL: 0.01 | AENT: -4.69 | BCLOSS: 0.00
+| [33mtrain[0m | E: 124 | S: 62000 | R: 219.71 | TR: 266.23 | TF: 110 | LR: 110 | NR: 0 | D: 02.8 s | TD: 409.1 s | BR: 0.13 | ALOSS: -19.07 | CLOSS: 0.01 | TLOSS: -0.01 | TVAL: 0.01 | AENT: -4.73 | BCLOSS: 0.00
+| [33mtrain[0m | E: 125 | S: 62500 | R: 214.50 | TR: 258.02 | TF: 110 | LR: 110 | NR: 0 | D: 02.8 s | TD: 411.9 s | BR: 0.13 | ALOSS: -19.26 | CLOSS: 0.01 | TLOSS: -0.01 | TVAL: 0.02 | AENT: -4.50 | BCLOSS: 0.00
+| [33mtrain[0m | E: 126 | S: 63000 | R: 212.70 | TR: 257.37 | TF: 110 | LR: 110 | NR: 0 | D: 03.0 s | TD: 414.9 s | BR: 0.14 | ALOSS: -19.45 | CLOSS: 0.01 | TLOSS: -0.01 | TVAL: 0.02 | AENT: -4.42 | BCLOSS: 0.00
+| [33mtrain[0m | E: 127 | S: 63500 | R: 210.97 | TR: 263.01 | TF: 110 | LR: 110 | NR: 0 | D: 02.9 s | TD: 417.8 s | BR: 0.14 | ALOSS: -19.62 | CLOSS: 0.01 | TLOSS: -0.01 | TVAL: 0.02 | AENT: -4.47 | BCLOSS: 0.00
+| [33mtrain[0m | E: 128 | S: 64000 | R: 209.21 | TR: 249.98 | TF: 110 | LR: 110 | NR: 0 | D: 02.8 s | TD: 420.6 s | BR: 0.14 | ALOSS: -19.79 | CLOSS: 0.01 | TLOSS: -0.01 | TVAL: 0.02 | AENT: -4.37 | BCLOSS: 0.00
+| [33mtrain[0m | E: 129 | S: 64500 | R: 211.43 | TR: 266.75 | TF: 110 | LR: 110 | NR: 0 | D: 02.8 s | TD: 423.5 s | BR: 0.14 | ALOSS: -19.96 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.02 | AENT: -4.16 | BCLOSS: 0.00
+| [33mtrain[0m | E: 130 | S: 65000 | R: 210.51 | TR: 261.33 | TF: 110 | LR: 110 | NR: 0 | D: 03.1 s | TD: 426.5 s | BR: 0.14 | ALOSS: -20.13 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.02 | AENT: -4.13 | BCLOSS: 0.00
+Reward function is updated!! ACC: 0.9500000000000001
+| [33mtrain[0m | E: 131 | S: 65500 | R: 202.06 | TR: 248.76 | TF: 110 | LR: 110 | NR: 0 | D: 03.2 s | TD: 429.7 s | BR: 0.12 | ALOSS: -20.18 | CLOSS: 0.01 | TLOSS: 0.01 | TVAL: 0.02 | AENT: -3.24 | BCLOSS: 0.00
+| [33mtrain[0m | E: 132 | S: 66000 | R: 178.55 | TR: 257.15 | TF: 120 | LR: 120 | NR: 0 | D: 02.8 s | TD: 432.5 s | BR: 0.12 | ALOSS: -20.31 | CLOSS: 0.01 | TLOSS: 0.01 | TVAL: 0.02 | AENT: -3.41 | BCLOSS: 0.00
+| [33mtrain[0m | E: 133 | S: 66500 | R: 184.43 | TR: 261.00 | TF: 120 | LR: 120 | NR: 0 | D: 02.8 s | TD: 435.4 s | BR: 0.12 | ALOSS: -20.40 | CLOSS: 0.01 | TLOSS: 0.01 | TVAL: 0.02 | AENT: -3.63 | BCLOSS: 0.00
+| [33mtrain[0m | E: 134 | S: 67000 | R: 184.84 | TR: 256.53 | TF: 120 | LR: 120 | NR: 0 | D: 02.8 s | TD: 438.2 s | BR: 0.12 | ALOSS: -20.49 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.02 | AENT: -3.77 | BCLOSS: 0.00
+| [33mtrain[0m | E: 135 | S: 67500 | R: 185.37 | TR: 262.54 | TF: 120 | LR: 120 | NR: 0 | D: 02.9 s | TD: 441.1 s | BR: 0.13 | ALOSS: -20.62 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.88 | BCLOSS: 0.00
+| [33mtrain[0m | E: 136 | S: 68000 | R: 187.84 | TR: 264.77 | TF: 120 | LR: 120 | NR: 0 | D: 02.9 s | TD: 443.9 s | BR: 0.13 | ALOSS: -20.71 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.93 | BCLOSS: 0.00
+| [33mtrain[0m | E: 137 | S: 68500 | R: 193.26 | TR: 270.29 | TF: 120 | LR: 120 | NR: 0 | D: 02.9 s | TD: 446.8 s | BR: 0.13 | ALOSS: -20.83 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.00 | BCLOSS: 0.00
+| [33mtrain[0m | E: 138 | S: 69000 | R: 178.90 | TR: 250.49 | TF: 120 | LR: 120 | NR: 0 | D: 02.8 s | TD: 449.7 s | BR: 0.13 | ALOSS: -20.93 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.99 | BCLOSS: 0.00
+| [33mtrain[0m | E: 139 | S: 69500 | R: 182.42 | TR: 252.57 | TF: 120 | LR: 120 | NR: 0 | D: 02.9 s | TD: 452.5 s | BR: 0.13 | ALOSS: -21.03 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.01 | AENT: -3.99 | BCLOSS: 0.00
+| [33mtrain[0m | E: 140 | S: 70000 | R: 189.07 | TR: 267.79 | TF: 120 | LR: 120 | NR: 0 | D: 02.9 s | TD: 455.4 s | BR: 0.14 | ALOSS: -21.14 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.05 | BCLOSS: 0.00
+| [32meval[0m  | E: 140 | S: 70000 | R: 261.98 | TR: 261.98 | TS: 0.00
+Reward function is updated!! ACC: 0.7589743589743589
+| [33mtrain[0m | E: 141 | S: 70500 | R: 183.85 | TR: 256.42 | TF: 120 | LR: 120 | NR: 0 | D: 07.1 s | TD: 462.5 s | BR: 0.31 | ALOSS: -21.53 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.02 | AENT: -4.16 | BCLOSS: 0.00
+| [33mtrain[0m | E: 142 | S: 71000 | R: 271.36 | TR: 256.19 | TF: 130 | LR: 130 | NR: 0 | D: 02.8 s | TD: 465.3 s | BR: 0.31 | ALOSS: -21.85 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.02 | AENT: -4.12 | BCLOSS: 0.00
+| [33mtrain[0m | E: 143 | S: 71500 | R: 265.69 | TR: 247.70 | TF: 130 | LR: 130 | NR: 0 | D: 02.8 s | TD: 468.1 s | BR: 0.31 | ALOSS: -22.18 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.02 | AENT: -4.00 | BCLOSS: 0.00
+| [33mtrain[0m | E: 144 | S: 72000 | R: 269.80 | TR: 256.90 | TF: 130 | LR: 130 | NR: 0 | D: 02.9 s | TD: 471.0 s | BR: 0.31 | ALOSS: -22.47 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.02 | AENT: -3.96 | BCLOSS: 0.00
+| [33mtrain[0m | E: 145 | S: 72500 | R: 269.37 | TR: 259.82 | TF: 130 | LR: 130 | NR: 0 | D: 02.9 s | TD: 473.9 s | BR: 0.32 | ALOSS: -22.78 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.02 | AENT: -3.96 | BCLOSS: 0.00
+| [33mtrain[0m | E: 146 | S: 73000 | R: 271.73 | TR: 256.04 | TF: 130 | LR: 130 | NR: 0 | D: 02.8 s | TD: 476.7 s | BR: 0.32 | ALOSS: -23.08 | CLOSS: 0.01 | TLOSS: 0.00 | TVAL: 0.02 | AENT: -3.92 | BCLOSS: 0.00
+| [33mtrain[0m | E: 147 | S: 73500 | R: 275.18 | TR: 268.91 | TF: 130 | LR: 130 | NR: 0 | D: 02.8 s | TD: 479.5 s | BR: 0.32 | ALOSS: -23.41 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.02 | AENT: -4.01 | BCLOSS: 0.00
+| [33mtrain[0m | E: 148 | S: 74000 | R: 263.20 | TR: 243.71 | TF: 130 | LR: 130 | NR: 0 | D: 02.9 s | TD: 482.4 s | BR: 0.32 | ALOSS: -23.68 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.02 | AENT: -4.00 | BCLOSS: 0.00
+| [33mtrain[0m | E: 149 | S: 74500 | R: 267.93 | TR: 252.41 | TF: 130 | LR: 130 | NR: 0 | D: 02.8 s | TD: 485.2 s | BR: 0.32 | ALOSS: -23.97 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.01 | AENT: -4.00 | BCLOSS: 0.00
+| [33mtrain[0m | E: 150 | S: 75000 | R: 267.60 | TR: 253.86 | TF: 130 | LR: 130 | NR: 0 | D: 02.9 s | TD: 488.1 s | BR: 0.32 | ALOSS: -24.26 | CLOSS: 0.01 | TLOSS: -0.00 | TVAL: 0.02 | AENT: -4.03 | BCLOSS: 0.00
+Reward function is updated!! ACC: 0.7999999999999999
+| [33mtrain[0m | E: 151 | S: 75500 | R: 273.67 | TR: 260.11 | TF: 130 | LR: 130 | NR: 0 | D: 03.3 s | TD: 491.4 s | BR: 0.46 | ALOSS: -24.70 | CLOSS: 0.01 | TLOSS: 0.02 | TVAL: 0.01 | AENT: -2.88 | BCLOSS: 0.00
+| [33mtrain[0m | E: 152 | S: 76000 | R: 277.29 | TR: 254.49 | TF: 140 | LR: 140 | NR: 0 | D: 03.1 s | TD: 494.5 s | BR: 0.46 | ALOSS: -25.10 | CLOSS: 0.01 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -3.09 | BCLOSS: 0.00
+| [33mtrain[0m | E: 153 | S: 76500 | R: 279.36 | TR: 263.76 | TF: 140 | LR: 140 | NR: 0 | D: 02.9 s | TD: 497.4 s | BR: 0.46 | ALOSS: -25.49 | CLOSS: 0.01 | TLOSS: 0.01 | TVAL: 0.01 | AENT: -3.32 | BCLOSS: 0.00
